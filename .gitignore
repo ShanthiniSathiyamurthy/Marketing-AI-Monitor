@@ -1,0 +1,14 @@
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore large data files
+*.csv
+*.xlsx
+
+# Ignore model files (Optional - upload if small, ignore if >100MB)
+# *.pkl
+
+# Ignore environment files
+.env
+venv/
